@@ -6,7 +6,13 @@ Globals:
   Function:
     Timeout: 300
     MemorySize: 512
-    Runtime: python3.11
+    Runtime: python3.12
+
+Parameters:
+  KnowledgeBaseId:
+    Type: String
+    Description: Amazon Bedrock Knowledge Base ID
+    Default: 33APZ5EMBI  # Replace with your actual Knowledge Base ID
 
 Resources:
   StrandsTravelAgentFunction:
@@ -17,7 +23,7 @@ Resources:
       Environment:
         Variables:
           SESSIONS_TABLE: !Ref SessionsTable
-          KNOWLEDGE_BASE_ID: ""  # Will be  updated later
+          KNOWLEDGE_BASE_ID: !Ref KnowledgeBaseId
       Policies:
         - AmazonBedrockFullAccess
         - DynamoDBCrudPolicy:
