@@ -20,7 +20,7 @@ La diferencia está en el equilibrio entre comodidad y libertad.
 
 Los servicios administrados como Amazon Q o Bedrock Agents son muy rápidos de poner en marcha porque ya vienen listos y resuelven tareas específicas con poca configuración. Sin embargo, al venir tan empaquetados, siguen reglas definidas por la plataforma y no siempre permiten la personalización profunda que un proyecto necesita cuando queremos integrar lógica muy propia, varios proveedores o herramientas fuera de la nube de AWS.
 
-Ahí es donde destaca Strands. Al trabajar directamente con el framework tenemos las riendas completas del agente, elegimos qué modelo usar como cerebro, diseñamos exactamente qué herramientas tiene a su alcance y decidimos cómo guarda su memoria o cómo interactúa con otros sistemas.
+Ahí es donde destaca Strands. Al trabajar directamente con el framework se tiene el control completo del agente, se puede elegir qué modelo usar como cerebro, diseñar exactamente qué herramientas tiene a su alcance y decidir cómo guarda su memoria o cómo interactúa con otros sistemas.
 
 ## Cuándo elegir cada uno
 
